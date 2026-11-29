@@ -19,7 +19,7 @@ window.STBV_DATA = {
     {
       "id": "arcade",
       "name": "ORIGAMI.exe — ARCADE MODE",
-      "category": "Juegos",
+      "category": "Streaming",
       "theme": "lime",
       "cover": "assets/covers/arcade.jpeg",
       "description": "Una mezcla para acompañar tus partidas.",
@@ -35,8 +35,8 @@ window.STBV_DATA = {
     {
       "id": "midnight",
       "name": "ORIGAMI.exe — MIDNIGHT MODE",
-      "category": "Ambiente",
-      "theme": "blue",
+      "category": "Streaming",
+      "theme": "lime",
       "cover": "assets/covers/midnight.jpeg",
       "description": "Una selección de ambiente nocturno y alternativo.",
       "note": "MIDNIGHT MODE",
@@ -52,7 +52,7 @@ window.STBV_DATA = {
       "id": "4fold",
       "name": "ORIGAMI.exe — 4FOLD",
       "category": "Streaming",
-      "theme": "pink",
+      "theme": "lime",
       "cover": "assets/covers/4fold.jpeg",
       "description": "DUAL × LUNÉ × COER × ONEDOOR.",
       "note": "4FOLD",
