@@ -66,7 +66,7 @@ window.STBV_DATA = {
         "Multifandom"
       ],
       "coverFallback": "assets/covers/4fold.svg"
-    },
+    }
   ],
   "forms": {
     "archive": ""

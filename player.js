@@ -5,8 +5,8 @@ function mountPlayer(){
   const body=$('player-body');if(body.querySelector('iframe'))return;
   const src=embedUrl(currentPlaylist.links?.spotify);if(!src)return;
   const frame=el('iframe');frame.title='Spotify — '+currentPlaylist.name;frame.src=src;
-  frame.width='100%';frame.height='352';frame.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;
-  frame.referrerPolicy='strict-origin-when-cross-origin';
+  frame.width='100%';frame.height='152';frame.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;
+  frame.style.borderRadius='12px';frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';
   const actions=el('div','actions player-dock-actions');
   for(const [key,label] of Object.entries(platforms)){const a=link('Abrir en '+label+' ↗',currentPlaylist.links?.[key]);if(a)actions.append(a);}
   body.replaceChildren(frame,actions,el('p','small-note','La reproducción depende de Spotify y de tu navegador.'));
