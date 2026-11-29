@@ -324,31 +324,58 @@ window.STBV_DATA = {
   ],
   "members": [
     {
+      "id": "drew",
+      "name": "Drew",
+      "country": "Estados Unidos",
+      "accent": "#bac8ed",
+      "image": "",
+      "bio": "Antes de STBV, trabajó como bailarín y coreógrafo; colaboró en escenarios de artistas como BTS y Karol G.",
+      "url": "",
+      "fullName": "Andrew Joseph Venegas",
+      "birthday": "2000-01-22",
+      "hometown": "West Covina, California",
+      "role": "Líder · Bailarín principal",
+      "zodiac": "Acuario",
+      "mbti": "ENFJ",
+      "emoji": "🐶",
+      "instagram": "and.venn",
+      "tiktok": "drewvenegas"
+    },
+    {
       "id": "alejandro",
       "name": "Alejandro",
       "country": "Perú",
       "accent": "#e6b6bd",
       "image": "",
-      "bio": "",
-      "url": ""
-    },
-    {
-      "id": "drew",
-      "name": "Drew",
-      "country": "Estados Unidos / México",
-      "accent": "#bac8ed",
-      "image": "",
-      "bio": "",
-      "url": ""
+      "bio": "Cambió el tenis competitivo por la música. Estudió música popular y publicó canciones como solista.",
+      "url": "",
+      "fullName": "Alejandro Aramburú Senno",
+      "birthday": "2004-04-17",
+      "hometown": "Lima",
+      "role": "Vocalista líder · All-rounder",
+      "zodiac": "Aries",
+      "mbti": "ENFJ",
+      "emoji": "🐹",
+      "instagram": "alearamburu_oficial",
+      "tiktok": "alearamburu_oficial"
     },
     {
       "id": "gabi",
       "name": "Gabi",
-      "country": "Puerto Rico",
+      "country": "Puerto Rico / Estados Unidos",
       "accent": "#e6d1a5",
       "image": "",
-      "bio": "",
-      "url": ""
+      "bio": "Empezó a bailar a los diez años y actuó en la serie Súbete a Mi Moto.",
+      "url": "",
+      "fullName": "Alejandro Gabriel Bermúdez López",
+      "birthday": "2005-06-15",
+      "hometown": "Miami; creció en San Juan",
+      "role": "Bailarín líder · Visual · Centro",
+      "zodiac": "Géminis",
+      "mbti": "ENFP",
+      "emoji": "🐥",
+      "instagram": "gabiprpr",
+      "tiktok": "gabinadamas"
     },
     {
       "id": "kaue",
@@ -356,8 +383,17 @@ window.STBV_DATA = {
       "country": "Brasil",
       "accent": "#c8dfa9",
       "image": "",
-      "bio": "",
-      "url": ""
+      "bio": "Cantó desde pequeño en la iglesia y ganó The Voice Kids Brasil a los catorce años.",
+      "url": "",
+      "fullName": "Kauê Penna Forte",
+      "birthday": "2006-10-04",
+      "hometown": "São João de Meriti, Río de Janeiro",
+      "role": "Vocalista principal",
+      "zodiac": "Libra",
+      "mbti": "INFP",
+      "emoji": "🥝 / 🐆 / 🐨",
+      "instagram": "kauepenna",
+      "tiktok": "kauepenna"
     },
     {
       "id": "kenneth",
@@ -365,16 +401,35 @@ window.STBV_DATA = {
       "country": "México",
       "accent": "#d9c2ec",
       "image": "",
-      "bio": "",
-      "url": ""
+      "bio": "Inició su carrera artística en Pequeños Gigantes y participó en varias telenovelas mexicanas.",
+      "url": "",
+      "fullName": "Kenneth Jesús Lagunes Villegas",
+      "birthday": "2009-10-18",
+      "hometown": "Veracruz",
+      "role": "Vocalista líder · Menor del grupo",
+      "zodiac": "Libra",
+      "mbti": "ENFJ",
+      "emoji": "🔥 / 🦐 / 🦡 / 🐟",
+      "instagram": "soykennethlavill",
+      "tiktok": "soykennethlavill"
     }
   ],
-  "memberSource": "https://www.universalmusic.com.br/2026/03/13/santos-bravos-da-hybe-latin-america-lanca-seu-ep-de-estreia-dual/",
+  "memberSource": "https://kprofiles.com/santos-bravos-members-profile/",
   "introductionUrl": "https://www.youtube.com/watch?v=Y5E-QBg5qzM",
   "about": {
     "title": "Hola, DUAL ♡",
     "description": "STBV_OS — A little corner of the BRAVOVERSE. Built by a DUAL. Made for DUALS. From pre-debut to infinity. ♡ Un espacio fan-made para compartir música, recuerdos y creatividad. Creado y mantenido por @standiumexe. Para sugerencias, correcciones o contacto, encuéntrame en X.",
     "socialUrl": "https://x.com/standiumexe",
     "socialLabel": "@standiumexe · X ↗"
+  },
+  "groupProfile": {
+    "name": "Santos Bravos",
+    "agency": "HYBE Latin America",
+    "debut": "2025-10-21",
+    "debutSingle": "0%",
+    "fandom": "DUAL",
+    "description": "Grupo latinoamericano de cinco integrantes, formado a través del reality Santos Bravos.",
+    "website": "https://santosbravos.com/",
+    "sourceCredit": "KProfiles · midnightdewi"
   }
 };
