@@ -5,7 +5,7 @@ window.STBV_DATA = {
       "name": "STBV_ARCHIVE.exe",
       "category": "Archivo",
       "theme": "pink",
-      "cover": "assets/covers/archive.png",
+      "cover": "assets/covers/archive.jpeg",
       "description": "From pre-debut to infinity ♡",
       "note": "ARCHIVE MODE",
       "links": {
@@ -21,7 +21,7 @@ window.STBV_DATA = {
       "name": "ORIGAMI.exe — ARCADE MODE",
       "category": "Juegos",
       "theme": "lime",
-      "cover": "assets/covers/arcade.png",
+      "cover": "assets/covers/arcade.jpeg",
       "description": "Una mezcla para acompañar tus partidas.",
       "note": "ARCADE MODE",
       "links": {
@@ -37,7 +37,7 @@ window.STBV_DATA = {
       "name": "ORIGAMI.exe — MIDNIGHT MODE",
       "category": "Ambiente",
       "theme": "blue",
-      "cover": "assets/covers/midnight.png",
+      "cover": "assets/covers/midnight.jpeg",
       "description": "Una selección de ambiente nocturno y alternativo.",
       "note": "MIDNIGHT MODE",
       "links": {
@@ -53,7 +53,7 @@ window.STBV_DATA = {
       "name": "ORIGAMI.exe — 4FOLD",
       "category": "Streaming",
       "theme": "pink",
-      "cover": "assets/covers/4fold.png",
+      "cover": "assets/covers/4fold.jpeg",
       "description": "DUAL × LUNÉ × COER × ONEDOOR.",
       "note": "4FOLD",
       "links": {
