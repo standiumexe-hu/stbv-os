@@ -5,27 +5,11 @@ window.STBV_DATA = {
       "name": "STBV_ARCHIVE.exe",
       "category": "Archivo",
       "theme": "pink",
-      "cover": "assets/covers/archive.svg",
-      "description": "Un archivo sonoro: canciones, covers, escenarios, sesiones y recuerdos. From pre-debut to infinity ♡",
+      "cover": "assets/covers/archive.png",
+      "description": "From pre-debut to infinity ♡",
       "note": "ARCHIVE MODE",
       "links": {
         "appleMusic": "https://music.apple.com/mx/playlist/stbv-archive-exe/pl.u-EdAVzEVCD2KKA1e",
-        "spotify": "",
-        "youtubeMusic": "",
-        "amazonMusic": "",
-        "deezer": ""
-      }
-    },
-    {
-      "id": "global",
-      "name": "ORIGAMI.exe — GLOBAL MIX",
-      "category": "Streaming",
-      "theme": "lime",
-      "cover": "assets/covers/global.svg",
-      "description": "Origami en una mezcla de géneros, sonidos y canciones para descubrir.",
-      "note": "GLOBAL MIX",
-      "links": {
-        "appleMusic": "https://music.apple.com/mx/playlist/origami-exe/pl.u-55D6XGKF6NooLp2",
         "spotify": "",
         "youtubeMusic": "",
         "amazonMusic": "",
@@ -37,7 +21,7 @@ window.STBV_DATA = {
       "name": "ORIGAMI.exe — ARCADE MODE",
       "category": "Juegos",
       "theme": "lime",
-      "cover": "assets/covers/arcade.svg",
+      "cover": "assets/covers/arcade.png",
       "description": "Una mezcla para acompañar tus partidas.",
       "note": "ARCADE MODE",
       "links": {
@@ -53,7 +37,7 @@ window.STBV_DATA = {
       "name": "ORIGAMI.exe — MIDNIGHT MODE",
       "category": "Ambiente",
       "theme": "blue",
-      "cover": "assets/covers/midnight.svg",
+      "cover": "assets/covers/midnight.png",
       "description": "Una selección de ambiente nocturno y alternativo.",
       "note": "MIDNIGHT MODE",
       "links": {
@@ -69,8 +53,8 @@ window.STBV_DATA = {
       "name": "ORIGAMI.exe — 4FOLD",
       "category": "Streaming",
       "theme": "pink",
-      "cover": "assets/covers/4fold.svg",
-      "description": "Una selección de ORIGAMI.exe para escuchar a tu ritmo.",
+      "cover": "assets/covers/4fold.png",
+      "description": "DUAL × LUNÉ × COER × ONEDOOR.",
       "note": "4FOLD",
       "links": {
         "appleMusic": "https://music.apple.com/mx/playlist/origami-exe-4fold/pl.u-MDAWvVJuAxKKdGg",
