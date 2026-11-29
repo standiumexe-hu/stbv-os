@@ -9,23 +9,7 @@ window.STBV_DATA = {
       "description": "Un archivo sonoro: canciones, covers, escenarios, sesiones y recuerdos. From pre-debut to infinity ♡",
       "note": "ARCHIVE MODE",
       "links": {
-        "appleMusic": "",
-        "spotify": "",
-        "youtubeMusic": "",
-        "amazonMusic": "",
-        "deezer": ""
-      }
-    },
-    {
-      "id": "stadium",
-      "name": "STANdium.exe",
-      "category": "Streaming",
-      "theme": "blue",
-      "cover": "assets/covers/stadium.svg",
-      "description": "Una playlist para acompañar el streaming de Santos Bravos. NOW PLAYING: ORIGAMI ♡",
-      "note": "STREAM MODE",
-      "links": {
-        "appleMusic": "",
+        "appleMusic": "https://music.apple.com/mx/playlist/stbv-archive-exe/pl.u-EdAVzEVCD2KKA1e",
         "spotify": "",
         "youtubeMusic": "",
         "amazonMusic": "",
@@ -42,6 +26,54 @@ window.STBV_DATA = {
       "note": "GLOBAL MIX",
       "links": {
         "appleMusic": "https://music.apple.com/mx/playlist/origami-exe/pl.u-55D6XGKF6NooLp2",
+        "spotify": "",
+        "youtubeMusic": "",
+        "amazonMusic": "",
+        "deezer": ""
+      }
+    },
+    {
+      "id": "arcade",
+      "name": "ORIGAMI.exe — ARCADE MODE",
+      "category": "Juegos",
+      "theme": "lime",
+      "cover": "assets/covers/arcade.svg",
+      "description": "Una mezcla para acompañar tus partidas.",
+      "note": "ARCADE MODE",
+      "links": {
+        "appleMusic": "https://music.apple.com/mx/playlist/origami-exe-arcade-mode/pl.u-XkD046RF2mKKJYL",
+        "spotify": "",
+        "youtubeMusic": "",
+        "amazonMusic": "",
+        "deezer": ""
+      }
+    },
+    {
+      "id": "midnight",
+      "name": "ORIGAMI.exe — MIDNIGHT MODE",
+      "category": "Ambiente",
+      "theme": "blue",
+      "cover": "assets/covers/midnight.svg",
+      "description": "Una selección de ambiente nocturno y alternativo.",
+      "note": "MIDNIGHT MODE",
+      "links": {
+        "appleMusic": "https://music.apple.com/mx/playlist/origami-exe-midnight-mode/pl.u-MDAWvM3uAxKKdGg",
+        "spotify": "",
+        "youtubeMusic": "",
+        "amazonMusic": "",
+        "deezer": ""
+      }
+    },
+    {
+      "id": "4fold",
+      "name": "ORIGAMI.exe — 4FOLD",
+      "category": "Streaming",
+      "theme": "pink",
+      "cover": "assets/covers/4fold.svg",
+      "description": "Una selección de ORIGAMI.exe para escuchar a tu ritmo.",
+      "note": "4FOLD",
+      "links": {
+        "appleMusic": "https://music.apple.com/mx/playlist/origami-exe-4fold/pl.u-MDAWvVJuAxKKdGg",
         "spotify": "",
         "youtubeMusic": "",
         "amazonMusic": "",
@@ -342,8 +374,8 @@ window.STBV_DATA = {
   "introductionUrl": "https://www.youtube.com/watch?v=Y5E-QBg5qzM",
   "about": {
     "title": "Hola, DUAL ♡",
-    "description": "STBV_OS — A little corner of the BRAVOVERSE. Built by a DUAL. Made for DUALS. From pre-debut to infinity. ♡ Un espacio fan-made para compartir música, recuerdos y creatividad.",
-    "socialUrl": "",
-    "socialLabel": "Mi cuenta de fan en X"
+    "description": "STBV_OS — A little corner of the BRAVOVERSE. Built by a DUAL. Made for DUALS. From pre-debut to infinity. ♡ Un espacio fan-made para compartir música, recuerdos y creatividad. Creado y mantenido por @standiumexe. Para sugerencias, correcciones o contacto, encuéntrame en X.",
+    "socialUrl": "https://x.com/standiumexe",
+    "socialLabel": "@standiumexe · X ↗"
   }
 };

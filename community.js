@@ -6,8 +6,10 @@ function searchList(root,placeholder,items,match,draw){
 }
 function renderArchive(root){
   searchList(root,'Buscar en el archivo…',data.archive,x=>[x.title,x.description,x.category].join(' '),(area,items)=>renderList(area,items,'No hay coincidencias en el archivo.'));
+  const playlist=data.playlists.find(p=>p.id==='archive');if(playlist){const actions=el('div','actions archive-listen');const a=link('♫ Escuchar STBV_ARCHIVE.exe en Apple Music',playlist.links?.appleMusic);if(a)actions.append(a);if(embedUrl(playlist.links?.appleMusic))actions.append(button('▶ Reproductor',()=>openPlayer(playlist),'action primary'));root.append(actions);}
   const panel=el('section','community-panel');panel.append(el('h4','','Help us complete the archive! ♡'),el('p','','¿Falta alguna canción, cover o presentación? También puedes reportar errores y enlaces rotos.'));
-  panel.append(makeCommunityForm('archive'));root.append(panel);
+  const contact=link('Sugerencias y contacto: @standiumexe en X ↗',data.about.socialUrl);if(contact)panel.append(contact);
+  if(data.forms?.archive)panel.append(makeCommunityForm('archive'));else panel.append(el('p','small-note','Por ahora, puedes enviarme tus sugerencias por X.'));root.append(panel);
 }
 function renderDiscography(root){
   searchList(root,'Buscar álbum, versión o canción…',data.discography,x=>[x.title,x.kind,x.description].join(' '),(area,items)=>renderList(area,items.map(x=>({...x,description:[x.kind,x.description].filter(Boolean).join(' · ')})),'No hay coincidencias.'));
