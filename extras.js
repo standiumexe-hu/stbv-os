@@ -47,14 +47,16 @@ function renderGames(root){
     ['BRAVO MATCH.exe','Combina piezas.','match','#dce7ae']
   ];
   const glyphs={cards:'<rect x="4" y="5" width="12" height="18" rx="2" transform="rotate(-10 10 14)"/><rect x="12" y="7" width="12" height="18" rx="2" fill="currentColor"/><path d="m15 14 3 3 3-3" stroke="#fffaf5"/>',catch:'<path d="M5 16h20l-3 9H8zM10 16l2-5m8 5-2-5M15 3v5M5 7l3 3m17-3-3 3"/>',choreo:'<rect x="4" y="4" width="8" height="8" rx="1"/><rect x="18" y="4" width="8" height="8" rx="1" fill="currentColor"/><rect x="4" y="18" width="8" height="8" rx="1" fill="currentColor"/><rect x="18" y="18" width="8" height="8" rx="1"/>',case:'<path d="M3 9V5h10l3 4h11v16H3z"/><circle cx="14" cy="16" r="4"/><path d="m17 19 4 4"/>',link:'<path d="M5 6h10v9h10v10M5 25v-9h5"/><circle cx="5" cy="6" r="3" fill="currentColor"/><circle cx="25" cy="25" r="3" fill="currentColor"/><circle cx="5" cy="25" r="2"/>',fox:'<path d="M4 4l8 5h6l8-5-2 15-9 7-9-7z"/><path d="m9 16 2 1m8 0 2-1m-8 5h4"/>',match:'<path d="m8 3 5 5-5 5-5-5zm14 0 5 5-5 5-5-5zM8 17l5 5-5 5-5-5zm14 0 5 5-5 5-5-5z"/>'};
+  let activeGame=null;
   games.forEach(([name,desc,key,color],i)=>{
-    const entry=el(i===0?'button':'div','game-shortcut'+(i===0?' available':' coming-soon'));
-    entry.title=desc+(i?' — En construcción':' — Jugar');
+    const available=key==='cards'||key==='choreo';
+    const entry=el(available?'button':'div','game-shortcut'+(available?' available':' coming-soon'));
+    entry.title=desc+(available?' — Jugar':' — En construcción');
     const icon=el('span','game-shortcut-icon');icon.style.setProperty('--game-color',color);icon.setAttribute('aria-hidden','true');
     icon.innerHTML='<svg viewBox="0 0 30 30" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+glyphs[key]+'</svg>';
-    entry.append(icon,el('span','game-shortcut-name',name),el('span','game-shortcut-status',i?'Próximamente':'▶ Jugar'));
-    if(i===0){entry.type='button';entry.setAttribute('aria-expanded','false');entry.addEventListener('click',()=>{if(!area.hidden){area.scrollIntoView({block:'start'});return;}disposeExtraGame();area.replaceChildren();area.hidden=false;entry.setAttribute('aria-expanded','true');renderMemoryGame(area);area.scrollIntoView({block:'start'});});}
+    entry.append(icon,el('span','game-shortcut-name',name),el('span','game-shortcut-status',available?'▶ Jugar':'Próximamente'));
+    if(available){entry.type='button';entry.setAttribute('aria-expanded','false');entry.addEventListener('click',()=>{if(activeGame===key){area.scrollIntoView({block:'start'});return;}disposeExtraGame();area.replaceChildren();area.hidden=false;activeGame=key;menu.querySelectorAll('button').forEach(b=>b.setAttribute('aria-expanded',String(b===entry)));if(key==='cards')renderMemoryGame(area);else renderChoreoGame(area);area.scrollIntoView({block:'start'});});}
     menu.append(entry);
   });
-  root.append(menu,area);$('item-count').textContent='1 juego disponible / 7';
+  root.append(menu,area);$('item-count').textContent='2 juegos disponibles / 7';
 }

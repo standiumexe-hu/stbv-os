@@ -156,3 +156,14 @@
 .music-dock #player-body iframe{width:100%;height:210px;min-height:200px;background:#111;border:0}
 .player-dock-actions{margin-top:8px}.music-dock #player-body .small-note{margin:6px 0 0;font-size:11px}.player-legal{color:#63456f;text-decoration:underline}
 @media(max-width:650px){.game-launcher{grid-template-columns:repeat(auto-fit,minmax(82px,1fr));gap:5px 2px}.game-shortcut{font-size:10px}.game-shortcut-icon{width:38px;height:38px}.game-shortcut-icon svg{width:24px;height:24px}}
+.music-dock #player-body iframe{height:352px;min-height:0;background:#121212;border-radius:10px}
+.music-dock{width:min(380px,calc(100% - 24px))}
+.choreo-board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:640px;margin:14px auto}
+.choreo-pad{display:grid;justify-items:center;align-content:center;gap:5px;min-width:0;min-height:110px;padding:8px 4px;background:var(--pad-color);color:#34263f;border:1px solid #8f789b;border-radius:4px;box-shadow:2px 3px #c2aec5;transition:filter .12s,transform .12s,box-shadow .12s}
+.choreo-pad:disabled{opacity:1;filter:brightness(.82)}
+.choreo-pad.lit{filter:brightness(1.22);outline:3px solid #633c69;outline-offset:2px;transform:translateY(-3px);box-shadow:0 0 16px #e99dc7}
+.choreo-pad:not(:disabled):active{transform:translateY(2px);box-shadow:none;filter:brightness(1.12)}
+.choreo-emoji{font-size:clamp(22px,4vw,34px)}.choreo-name{font:bold 11px var(--mono);overflow-wrap:anywhere}.choreo-key{font:10px var(--mono);opacity:.75}
+.choreo-status{min-height:2.5em;display:grid;place-items:center;margin:14px 0 4px;text-align:center;background:#f0e2ee;color:#493655;padding:10px;font:bold 13px var(--mono)}
+@media(max-width:650px){.choreo-board{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.choreo-pad{min-height:84px}.choreo-name{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.choreo-pad{transition:none}.choreo-pad.lit{transform:none}}

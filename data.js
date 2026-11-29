@@ -8,7 +8,8 @@ window.STBV_DATA = {
       "description": "From pre-debut to infinity ♡",
       "note": "ARCHIVE MODE",
       "links": {
-        "youtubeMusic": "https://music.youtube.com/playlist?list=PLHLSMGi2aGow"
+        "youtubeMusic": "https://music.youtube.com/playlist?list=PLHLSMGi2aGow",
+        "spotify": "https://open.spotify.com/playlist/7qvh0NPb5Jg9BNGKyGKeX6"
       },
       "categories": [
         "Archivo"
@@ -23,7 +24,8 @@ window.STBV_DATA = {
       "description": "Una mezcla para acompañar tus partidas.",
       "note": "ARCADE MODE",
       "links": {
-        "youtubeMusic": "https://music.youtube.com/playlist?list=PLAw2rZCccv4g"
+        "youtubeMusic": "https://music.youtube.com/playlist?list=PLAw2rZCccv4g",
+        "spotify": "https://open.spotify.com/playlist/6grwTqoQl5aTVjZSdA8Rof"
       },
       "categories": [
         "Streaming",
@@ -39,7 +41,8 @@ window.STBV_DATA = {
       "description": "Una selección de ambiente nocturno y alternativo.",
       "note": "MIDNIGHT MODE",
       "links": {
-        "youtubeMusic": "https://music.youtube.com/playlist?list=PLQdJROtp7af8"
+        "youtubeMusic": "https://music.youtube.com/playlist?list=PLQdJROtp7af8",
+        "spotify": "https://open.spotify.com/playlist/6PAK629UKH3C9hXOvhTQda"
       },
       "categories": [
         "Streaming",
@@ -55,13 +58,30 @@ window.STBV_DATA = {
       "description": "DUAL × LUNÉ × COER × ONEDOOR.",
       "note": "4FOLD",
       "links": {
-        "youtubeMusic": "https://music.youtube.com/playlist?list=PLcn3LwU8VnK0"
+        "youtubeMusic": "https://music.youtube.com/playlist?list=PLcn3LwU8VnK0",
+        "spotify": "https://open.spotify.com/playlist/1Euc9a7VJ3JiTaIZ1Kkssx"
       },
       "categories": [
         "Streaming",
         "Multifandom"
       ],
       "coverFallback": "assets/covers/4fold.svg"
+    },
+    {
+      "id": "global",
+      "name": "ORIGAMI.exe — GLOBAL MIX",
+      "theme": "lime",
+      "cover": "assets/covers/global.jpeg",
+      "coverFallback": "assets/covers/global.svg",
+      "description": "Different genres, different languages, one heartbeat.",
+      "note": "GLOBAL MIX",
+      "categories": [
+        "Streaming",
+        "Multigénero"
+      ],
+      "links": {
+        "spotify": "https://open.spotify.com/playlist/5da2DznLxhg8JISGUN9y4S"
+      }
     }
   ],
   "forms": {
