@@ -175,3 +175,15 @@
 .choreo-pad:last-child .choreo-emoji{color:#993c69}
 .choreo-key{position:absolute;top:6px;right:7px}
 @media(max-width:650px){.choreo-board{max-width:315px;gap:7px}.choreo-pad{min-height:0}}
+
+.taskbar{position:sticky;bottom:0;z-index:9;flex-shrink:0}
+#player-task{letter-spacing:0;max-width:230px}
+#player-task[aria-pressed=false]{background:#f4eaf2}
+@media(max-width:650px){
+  .taskbar:has(#player-task:not([hidden])) #task-button{flex:1;min-width:0}
+  .taskbar:has(#player-task:not([hidden])) .task-right{gap:5px;flex-shrink:0}
+  #player-task{max-width:44vw;font-size:10px;padding:7px 6px}
+}
+@media(max-width:430px){
+  .taskbar:has(#player-task:not([hidden])) #clock{display:none}
+}

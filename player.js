@@ -13,20 +13,26 @@ function mountPlayer(){
 }
 function setPlayerCollapsed(collapsed){
   if(!currentPlaylist)return;
-  const body=$('player-body');
-  if(collapsed){body.replaceChildren();body.hidden=true;}else{body.hidden=false;mountPlayer();}
-  $('player-toggle').textContent=collapsed?'□':'−';$('player-toggle').setAttribute('aria-expanded',String(!collapsed));
-  $('player-toggle').setAttribute('aria-label',collapsed?'Abrir reproductor':'Minimizar y detener reproducción');
-  $('player-toggle').title=collapsed?'Abrir reproductor':'Minimizar y detener reproducción';
+  const body=$('player-body'),dock=$('music-dock'),task=$('player-task'),toggle=$('player-toggle');
+  body.hidden=collapsed;
+  dock.hidden=collapsed;
+  task.hidden=false;
+  task.setAttribute('aria-pressed',String(!collapsed));
+  task.setAttribute('aria-expanded',String(!collapsed));
+  task.title=collapsed?'Restaurar BRAVO_PLAYER.exe':'Minimizar BRAVO_PLAYER.exe';
+  toggle.textContent='−';
+  toggle.setAttribute('aria-expanded',String(!collapsed));
+  if(!collapsed){mountPlayer();}
+  else{task.focus({preventScroll:true});}
 }
 function openPlayer(p){
   if(!embedUrl(p.links?.spotify)||state.section==='games')return;
   if(currentPlaylist?.id!==p.id){$('player-body').replaceChildren();currentPlaylist=p;}
   $('player-title').textContent=p.name;$('music-dock').hidden=false;$('player-task').hidden=false;setPlayerCollapsed(false);
 }
-function stopPlayer(){$('player-body').replaceChildren();$('music-dock').hidden=true;$('player-task').hidden=true;currentPlaylist=null;}
+function stopPlayer(){$('player-body').replaceChildren();$('music-dock').hidden=true;$('player-body').hidden=false;$('player-task').hidden=true;$('player-task').setAttribute('aria-pressed','false');$('player-task').setAttribute('aria-expanded','false');currentPlaylist=null;}
 function renderPlayer(root){
-  root.append(el('p','about-copy','Elige una playlist para escuchar en Spotify. El reproductor se mantiene abierto en las secciones de contenido. Para jugar mientras escuchas música, abre Spotify o YouTube Music en otra pestaña.'));
+  root.append(el('p','about-copy','Elige una playlist para escuchar en Spotify. Puedes minimizarlo y restaurarlo desde la barra de tareas sin recargar la playlist. El reproductor se mantiene activo en las secciones de contenido. Para jugar mientras escuchas música, abre Spotify o YouTube Music en otra pestaña.'));
   const list=el('div','player-list');
   for(const p of data.playlists){const card=el('article','content-item');const copy=el('div');copy.append(el('h4','',p.name));const actions=el('div','actions');if(embedUrl(p.links?.spotify))actions.append(button('▶ Abrir reproductor',()=>openPlayer(p),'action primary'));for(const [key,label] of Object.entries(platforms)){const a=link(label+' ↗',p.links?.[key]);if(a)actions.append(a);}if(!actions.children.length)actions.append(el('span','pending','Enlaces próximamente'));copy.append(actions);card.append(copy);list.append(card);}
   const terms=el('p','small-note','Reproductor oficial de Spotify. Puede ofrecer solo previsualizaciones. ');terms.append(link('Condiciones de Spotify ↗','https://www.spotify.com/legal/end-user-agreement/','player-legal'),document.createTextNode(' · '),link('Privacidad de Spotify ↗','https://www.spotify.com/legal/privacy-policy/','player-legal'));

@@ -6,11 +6,11 @@
   <meta name="description" content="Un espacio fan-made para compartir música, playlists y recuerdos de Santos Bravos.">
   <meta name="theme-color" content="#221b31">
   <title>STBV_OS — A little corner of the BRAVOVERSE.</title>
-  <link rel="stylesheet" href="styles.css?v=1.9">
+  <link rel="stylesheet" href="styles.css?v=1.10">
   <script src="data.js?v=1.9" defer></script>
   <script src="community.js?v=1.9" defer></script>
   <script src="extras.js?v=1.9" defer></script>
-  <script src="player.js?v=1.9" defer></script>
+  <script src="player.js?v=1.10" defer></script>
   <script src="memory.js?v=1.9" defer></script>
   <script src="choreo.js?v=1.9" defer></script>
   <script src="app.js?v=1.9" defer></script>
@@ -35,10 +35,10 @@
         <div class="bottom-note"><span>01 / STBV_OS</span><a id="creator-link" class="creator-link" href="https://x.com/standiumexe" target="_blank" rel="noopener noreferrer">MADE WITH ♡ BY @standiumexe ↗</a></div>
       </div>
     </main>
-    <footer class="taskbar"><div class="start-wrap"><button class="start" id="start" aria-expanded="false" aria-controls="start-menu"><span>▦</span> Start</button><nav id="start-menu" class="start-menu" aria-label="Menú de inicio" hidden></nav></div><div class="task-separator"></div><button class="task-button" id="task-button" aria-pressed="true">▤ STBV_ARCHIVE.exe</button><div class="task-right"><button type="button" id="player-task" class="task-button" hidden>♫ Player</button><span>♡ ONLINE</span><time id="clock"></time></div></footer>
+    <footer class="taskbar"><div class="start-wrap"><button class="start" id="start" aria-expanded="false" aria-controls="start-menu"><span>▦</span> Start</button><nav id="start-menu" class="start-menu" aria-label="Menú de inicio" hidden></nav></div><div class="task-separator"></div><button class="task-button" id="task-button" aria-pressed="true">▤ STBV_ARCHIVE.exe</button><div class="task-right"><button type="button" id="player-task" class="task-button" aria-controls="music-dock" aria-pressed="false" aria-expanded="false" hidden>♫ BRAVO_PLAYER.exe</button><span>♡ ONLINE</span><time id="clock"></time></div></footer>
   </div>
   <section id="music-dock" class="music-dock" hidden aria-label="Reproductor de Spotify">
-    <div class="window-bar"><h2 id="player-title">BRAVO_PLAYER.exe</h2><div class="window-controls"><button type="button" id="player-toggle" aria-label="Minimizar y detener reproducción" aria-expanded="true">−</button><button type="button" id="player-stop" aria-label="Cerrar y detener reproductor">×</button></div></div>
+    <div class="window-bar"><h2 id="player-title">BRAVO_PLAYER.exe</h2><div class="window-controls"><button type="button" id="player-toggle" aria-label="Minimizar reproductor" title="Minimizar reproductor" aria-expanded="true">−</button><button type="button" id="player-stop" aria-label="Cerrar y detener reproductor">×</button></div></div>
     <div id="player-body"></div>
   </section>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
