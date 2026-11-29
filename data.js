@@ -3,7 +3,6 @@ window.STBV_DATA = {
     {
       "id": "archive",
       "name": "STBV_ARCHIVE.exe",
-      "category": "Archivo",
       "theme": "pink",
       "cover": "assets/covers/archive.jpeg",
       "description": "From pre-debut to infinity ♡",
@@ -14,12 +13,15 @@ window.STBV_DATA = {
         "youtubeMusic": "",
         "amazonMusic": "",
         "deezer": ""
-      }
+      },
+      "categories": [
+        "Archivo"
+      ],
+      "coverFallback": "assets/covers/archive.svg"
     },
     {
       "id": "arcade",
       "name": "ORIGAMI.exe — ARCADE MODE",
-      "category": "Streaming",
       "theme": "lime",
       "cover": "assets/covers/arcade.jpeg",
       "description": "Una mezcla para acompañar tus partidas.",
@@ -30,13 +32,17 @@ window.STBV_DATA = {
         "youtubeMusic": "",
         "amazonMusic": "",
         "deezer": ""
-      }
+      },
+      "categories": [
+        "Streaming",
+        "Juegos"
+      ],
+      "coverFallback": "assets/covers/arcade.svg"
     },
     {
       "id": "midnight",
       "name": "ORIGAMI.exe — MIDNIGHT MODE",
-      "category": "Streaming",
-      "theme": "lime",
+      "theme": "blue",
       "cover": "assets/covers/midnight.jpeg",
       "description": "Una selección de ambiente nocturno y alternativo.",
       "note": "MIDNIGHT MODE",
@@ -46,13 +52,17 @@ window.STBV_DATA = {
         "youtubeMusic": "",
         "amazonMusic": "",
         "deezer": ""
-      }
+      },
+      "categories": [
+        "Streaming",
+        "Ambiente"
+      ],
+      "coverFallback": "assets/covers/midnight.svg"
     },
     {
       "id": "4fold",
       "name": "ORIGAMI.exe — 4FOLD",
-      "category": "Streaming",
-      "theme": "lime",
+      "theme": "pink",
       "cover": "assets/covers/4fold.jpeg",
       "description": "DUAL × LUNÉ × COER × ONEDOOR.",
       "note": "4FOLD",
@@ -62,7 +72,12 @@ window.STBV_DATA = {
         "youtubeMusic": "",
         "amazonMusic": "",
         "deezer": ""
-      }
+      },
+      "categories": [
+        "Streaming",
+        "Multifandom"
+      ],
+      "coverFallback": "assets/covers/4fold.svg"
     }
   ],
   "forms": {
