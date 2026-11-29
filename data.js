@@ -67,22 +67,6 @@ window.STBV_DATA = {
       ],
       "coverFallback": "assets/covers/4fold.svg"
     },
-    {
-      "id": "global",
-      "name": "ORIGAMI.exe — GLOBAL MIX",
-      "theme": "lime",
-      "cover": "assets/covers/global.jpeg",
-      "coverFallback": "assets/covers/global.svg",
-      "description": "Different genres, different languages, one heartbeat.",
-      "note": "GLOBAL MIX",
-      "categories": [
-        "Streaming",
-        "Multigénero"
-      ],
-      "links": {
-        "spotify": "https://open.spotify.com/playlist/5da2DznLxhg8JISGUN9y4S"
-      }
-    }
   ],
   "forms": {
     "archive": ""
