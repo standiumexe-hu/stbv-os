@@ -1,12 +1,36 @@
-// Edita este archivo para actualizar el contenido. No requiere compilación.
-// Usa id únicos, sin espacios. Deja url: "" para ocultar los botones no disponibles.
+
 window.STBV_DATA = {
   playlists: [
-    { id: "archive", name: "STBV_ARCHIVE.exe", category: "Archivo", theme: "pink", cover: "assets/covers/archive.svg", description: "Un archivo sonoro: canciones, covers, escenarios, sesiones y recuerdos. From pre-debut to infinity ♡", url: "", note: "ARCHIVE MODE" },
-    { id: "stadium", name: "STANdium.exe", category: "Streaming", theme: "blue", cover: "assets/covers/stadium.svg", description: "Una playlist para acompañar el streaming de Santos Bravos. NOW PLAYING: ORIGAMI ♡", url: "", note: "STREAM MODE" },
-    { id: "global", name: "ORIGAMI.exe — GLOBAL MIX", category: "Streaming", theme: "lime", cover: "assets/covers/global.svg", description: "Origami en una mezcla de géneros, sonidos y canciones para descubrir.", url: "https://music.apple.com/mx/playlist/origami-exe/pl.u-55D6XGKF6NooLp2", note: "GLOBAL MIX" }
+    { id: "archive", 
+      name: "STBV_ARCHIVE.exe", 
+      category: "Archivo", 
+      theme: "pink", 
+      cover: "assets/covers/archive.jpeg", 
+      description: "From pre-debut to infinity ♡",
+      url: "https://music.apple.com/mx/playlist/stbv-archive-exe/pl.u-EdAVzEVCD2KKA1e",
+      note: "ARCHIVE MODE" 
+    },
+    { id: "global",
+      name: "ORIGAMI.exe — GLOBAL MIX", 
+      category: "Streaming", 
+      theme: "lime", 
+      cover: "assets/covers/global.jpeg",
+      description: "Origami en una mezcla de géneros, sonidos y canciones para descubrir.", 
+      url: "https://music.apple.com/mx/playlist/origami-exe/pl.u-55D6XGKF6NooLp2", 
+      note: "GLOBAL MIX" 
+    },
+     { id: "global",
+      name: "ORIGAMI.exe — MIDNIGHT MODE", 
+      category: "Streaming", 
+      theme: "lime", 
+      cover: "assets/covers/midfnight.jpeg",
+      description: "Alternative pop, R&B, dreamy sounds & late-night feelings. ♡", 
+      url: "https://music.apple.com/mx/playlist/origami-exe-midnight-mode/pl.u-MDAWvM3uAxKKdGg", 
+      note: "MIDNIGHT MODE" 
+    },   
   ],
-  // Configura dos formularios en Formspree. No pongas contraseñas ni API keys aquí.
+
+ 
   forms: { archive: "", guestbook: "" },
   discography: [
     { title: "ORIGAMI", kind: "Canción", description: "", date: "", url: "" },
@@ -49,202 +73,7 @@ window.STBV_DATA = {
     { title: "Wallpapers & fan art", description: "Próximamente: espacio para compartir mis diseños.", url: "" }
   ],
   // El historial registra versiones del código; añade la fecha real de publicación si lo deseas.
-  memoryCollections: [
-    {
-      "id": "ep-dual-regulares",
-      "name": "EP DUAL regulares",
-      "back": "assets/games/memory/ep-dual-regulares/back.jpg",
-      "cards": [
-        {
-          "id": "ale",
-          "name": "Alejandro",
-          "image": "assets/games/memory/ep-dual-regulares/ale.jpg"
-        },
-        {
-          "id": "drew",
-          "name": "Drew",
-          "image": "assets/games/memory/ep-dual-regulares/drew.jpg"
-        },
-        {
-          "id": "gabi",
-          "name": "Gabi",
-          "image": "assets/games/memory/ep-dual-regulares/gabi.jpg"
-        },
-        {
-          "id": "kaue",
-          "name": "Kauê",
-          "image": "assets/games/memory/ep-dual-regulares/kaue.jpg"
-        },
-        {
-          "id": "kenneth",
-          "name": "Kenneth",
-          "image": "assets/games/memory/ep-dual-regulares/kenneth.jpg"
-        }
-      ]
-    },
-    {
-      "id": "la-fansign-kpopnara",
-      "name": "L.A. fansign kpopnara",
-      "back": "assets/games/memory/la-fansign-kpopnara/back.jpg",
-      "cards": [
-        {
-          "id": "ale",
-          "name": "Alejandro",
-          "image": "assets/games/memory/la-fansign-kpopnara/ale.jpg"
-        },
-        {
-          "id": "drew",
-          "name": "Drew",
-          "image": "assets/games/memory/la-fansign-kpopnara/drew.jpg"
-        },
-        {
-          "id": "gabi",
-          "name": "Gabi",
-          "image": "assets/games/memory/la-fansign-kpopnara/gabi.jpg"
-        },
-        {
-          "id": "kaue",
-          "name": "Kauê",
-          "image": "assets/games/memory/la-fansign-kpopnara/kaue.jpg"
-        },
-        {
-          "id": "kenneth",
-          "name": "Kenneth",
-          "image": "assets/games/memory/la-fansign-kpopnara/kenneth.jpg"
-        }
-      ]
-    },
-    {
-      "id": "class-of-santos-bravos-flower",
-      "name": "Class of Santos Bravos - Flower ver",
-      "back": "assets/games/memory/class-of-santos-bravos-flower/back.jpg",
-      "cards": [
-        {
-          "id": "ale",
-          "name": "Alejandro",
-          "image": "assets/games/memory/class-of-santos-bravos-flower/ale.jpg"
-        },
-        {
-          "id": "drew",
-          "name": "Drew",
-          "image": "assets/games/memory/class-of-santos-bravos-flower/drew.jpg"
-        },
-        {
-          "id": "gabi",
-          "name": "Gabi",
-          "image": "assets/games/memory/class-of-santos-bravos-flower/gabi.jpg"
-        },
-        {
-          "id": "kaue",
-          "name": "Kauê",
-          "image": "assets/games/memory/class-of-santos-bravos-flower/kaue.jpg"
-        },
-        {
-          "id": "kenneth",
-          "name": "Kenneth",
-          "image": "assets/games/memory/class-of-santos-bravos-flower/kenneth.jpg"
-        }
-      ]
-    },
-    {
-      "id": "lucky-draw-dongsong",
-      "name": "Lucky Draw DONGSONG",
-      "back": "assets/games/memory/lucky-draw-dongsong/back.jpg",
-      "cards": [
-        {
-          "id": "ale",
-          "name": "Alejandro",
-          "image": "assets/games/memory/lucky-draw-dongsong/ale.jpg"
-        },
-        {
-          "id": "drew",
-          "name": "Drew",
-          "image": "assets/games/memory/lucky-draw-dongsong/drew.jpg"
-        },
-        {
-          "id": "gabi",
-          "name": "Gabi",
-          "image": "assets/games/memory/lucky-draw-dongsong/gabi.jpg"
-        },
-        {
-          "id": "kaue",
-          "name": "Kauê",
-          "image": "assets/games/memory/lucky-draw-dongsong/kaue.jpg"
-        },
-        {
-          "id": "kenneth",
-          "name": "Kenneth",
-          "image": "assets/games/memory/lucky-draw-dongsong/kenneth.jpg"
-        }
-      ]
-    },
-    {
-      "id": "pobs-kpopnara",
-      "name": "POBS KPOPNARA",
-      "back": "assets/games/memory/pobs-kpopnara/back.jpg",
-      "cards": [
-        {
-          "id": "ale",
-          "name": "Alejandro",
-          "image": "assets/games/memory/pobs-kpopnara/ale.jpg"
-        },
-        {
-          "id": "drew",
-          "name": "Drew",
-          "image": "assets/games/memory/pobs-kpopnara/drew.jpg"
-        },
-        {
-          "id": "gabi",
-          "name": "Gabi",
-          "image": "assets/games/memory/pobs-kpopnara/gabi.jpg"
-        },
-        {
-          "id": "kaue",
-          "name": "Kauê",
-          "image": "assets/games/memory/pobs-kpopnara/kaue.jpg"
-        },
-        {
-          "id": "kenneth",
-          "name": "Kenneth",
-          "image": "assets/games/memory/pobs-kpopnara/kenneth.jpg"
-        }
-      ]
-    },
-    {
-      "id": "pobs-dongsong",
-      "name": "POBS DONGSONG",
-      "back": "assets/games/memory/pobs-dongsong/back.jpg",
-      "cards": [
-        {
-          "id": "ale",
-          "name": "Alejandro",
-          "image": "assets/games/memory/pobs-dongsong/ale.jpg"
-        },
-        {
-          "id": "drew",
-          "name": "Drew",
-          "image": "assets/games/memory/pobs-dongsong/drew.jpg"
-        },
-        {
-          "id": "gabi",
-          "name": "Gabi",
-          "image": "assets/games/memory/pobs-dongsong/gabi.jpg"
-        },
-        {
-          "id": "kaue",
-          "name": "Kauê",
-          "image": "assets/games/memory/pobs-dongsong/kaue.jpg"
-        },
-        {
-          "id": "kenneth",
-          "name": "Kenneth",
-          "image": "assets/games/memory/pobs-dongsong/kenneth.jpg"
-        }
-      ]
-    }
-  ],
   patchnotes: [
-    { version: "3.3", title: "Photocard Collection Update", changes: ["Seis colecciones de photocards reales: 30 frentes y seis reversos originales.", "Memorama visual de cinco parejas, cronómetro y récord local por colección."] },
     { version: "3.2", title: "Choose your BRAVO", changes: ["Cinco personajes seleccionables, animaciones idle/run y doce objetos ilustrados.", "Bonus, vidas extra y efectos temporales."] },
     { version: "3.1", title: "DUAL Arcade Update", changes: ["SongGuess: cinco intentos, pistas progresivas y fragmentos de audio opcionales.", "BRAVO_CATCH: arcade de objetos, tres vidas y récord local; controles de teclado y táctiles."] },
     { version: "3.0", title: "BRAVOVERSE expansion", changes: ["Nuevos módulos: PatchNotes, LostMedia, Credits, Meet_STBV, DUAL_GAMES y DUAL_TOOLKIT.", "Memorama y trivia interactivos; plantillas descargables.", "Aportaciones con permiso opcional de crédito; navegación agrupada."] },
