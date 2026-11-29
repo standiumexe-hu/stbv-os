@@ -36,7 +36,7 @@ function pauseExtraGame(){extraGamePause?.();}
 function disposeExtraGame(){extraGameCleanup?.();extraGamePause=null;extraGameCleanup=null;}
 function renderGames(root){
   const menu=el('div','arcade-menu');const area=el('section','game-area');
-  const games=[['Photocard Match','Encuentra parejas de photocards.','Disponible'],['BRAVO_CATCH.exe','Atrapa objetos con los personajes.','En construcción'],['CHOREO.exe','Memoriza y repite secuencias.','En construcción'],['CASE FILES.exe','Resuelve misterios mediante pistas.','En construcción'],['BRAVO LINK.exe','ZIP MODE / DUAL LINK: conecta caminos.','En construcción'],['KIXDOKU.exe','Un personaje por fila, columna y región.','En construcción'],['BRAVO MATCH.exe','Combina piezas iguales.','En construcción']];
+  const games=[['Photocard Match','Memorama de photocards.','Disponible'],['BRAVO_CATCH.exe','Atrapa objetos.','En construcción'],['CHOREO.exe','Memoriza secuencias.','En construcción'],['CASE FILES.exe','Resuelve pistas.','En construcción'],['BRAVO LINK.exe','Conecta caminos.','En construcción'],['KIXDOKU.exe','Lógica por regiones.','En construcción'],['BRAVO MATCH.exe','Combina piezas.','En construcción']];
   games.forEach(([name,desc,status],i)=>{const card=el('article','extra-card arcade-card');card.append(el('h4','',name),el('p','',desc));if(i===0)card.append(button('Jugar ♡',()=>{disposeExtraGame();area.replaceChildren();renderMemoryGame(area);area.scrollIntoView({block:'start'});},'action primary'));else card.append(el('span','pending',status));menu.append(card);});
   root.append(menu,area);area.append(el('p','empty','Selecciona Photocard Match para comenzar.'));$('item-count').textContent='1 juego disponible / 7';
 }
