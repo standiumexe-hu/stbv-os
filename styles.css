@@ -142,3 +142,17 @@
   .arcade-card h4{font-size:10px}
   .arcade-card p{font-size:9px}
 }
+
+.game-launcher{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px 4px;padding:6px 0 12px;border-bottom:1px solid #d3c4cf;margin-bottom:14px}
+.game-shortcut{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;text-align:center;min-width:0;padding:7px 3px 5px;background:none;border:1px solid transparent;color:#34263f;font:11px/1.3 var(--mono);border-radius:3px}
+.game-shortcut-icon{width:42px;height:42px;display:grid;place-items:center;background:var(--game-color);border:1px solid #584663;box-shadow:2px 2px #bca8bf,inset 1px 1px #fff9;color:#48364f;flex:none}
+.game-shortcut-name{overflow-wrap:anywhere;min-height:2.6em;max-width:100%;font-weight:bold}
+.game-shortcut-status{font-size:9px;color:#79677c;line-height:1.2}
+.game-shortcut.available .game-shortcut-status{color:#643455;font-weight:bold}
+.game-shortcut.coming-soon .game-shortcut-icon{opacity:.7}
+.game-shortcut.available:hover,.game-shortcut.available[aria-expanded=true]{background:#eddfed;border-color:#c5aec9}
+.game-shortcut.available:active .game-shortcut-icon{transform:translate(1px,1px);box-shadow:1px 1px #bca8bf}
+.music-dock{color:#34263f;width:min(350px,calc(100% - 24px));max-height:calc(100dvh - 76px)}
+.music-dock #player-body iframe{width:100%;height:210px;min-height:200px;background:#111;border:0}
+.player-dock-actions{margin-top:8px}.music-dock #player-body .small-note{margin:6px 0 0;font-size:11px}.player-legal{color:#63456f;text-decoration:underline}
+@media(max-width:650px){.game-launcher{grid-template-columns:repeat(auto-fit,minmax(82px,1fr));gap:5px 2px}.game-shortcut{font-size:10px}.game-shortcut-icon{width:38px;height:38px}.game-shortcut-icon svg{width:24px;height:24px}}

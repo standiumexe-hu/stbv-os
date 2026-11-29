@@ -8,11 +8,7 @@ window.STBV_DATA = {
       "description": "From pre-debut to infinity ♡",
       "note": "ARCHIVE MODE",
       "links": {
-        "appleMusic": "https://music.apple.com/mx/playlist/stbv-archive-exe/pl.u-EdAVzEVCD2KKA1e",
-        "spotify": "",
-        "youtubeMusic": "",
-        "amazonMusic": "",
-        "deezer": ""
+        "youtubeMusic": "https://music.youtube.com/playlist?list=PLHLSMGi2aGow"
       },
       "categories": [
         "Archivo"
@@ -27,11 +23,7 @@ window.STBV_DATA = {
       "description": "Una mezcla para acompañar tus partidas.",
       "note": "ARCADE MODE",
       "links": {
-        "appleMusic": "https://music.apple.com/mx/playlist/origami-exe-arcade-mode/pl.u-XkD046RF2mKKJYL",
-        "spotify": "",
-        "youtubeMusic": "",
-        "amazonMusic": "",
-        "deezer": ""
+        "youtubeMusic": "https://music.youtube.com/playlist?list=PLAw2rZCccv4g"
       },
       "categories": [
         "Streaming",
@@ -47,11 +39,7 @@ window.STBV_DATA = {
       "description": "Una selección de ambiente nocturno y alternativo.",
       "note": "MIDNIGHT MODE",
       "links": {
-        "appleMusic": "https://music.apple.com/mx/playlist/origami-exe-midnight-mode/pl.u-MDAWvM3uAxKKdGg",
-        "spotify": "",
-        "youtubeMusic": "",
-        "amazonMusic": "",
-        "deezer": ""
+        "youtubeMusic": "https://music.youtube.com/playlist?list=PLQdJROtp7af8"
       },
       "categories": [
         "Streaming",
@@ -67,11 +55,7 @@ window.STBV_DATA = {
       "description": "DUAL × LUNÉ × COER × ONEDOOR.",
       "note": "4FOLD",
       "links": {
-        "appleMusic": "https://music.apple.com/mx/playlist/origami-exe-4fold/pl.u-MDAWvVJuAxKKdGg",
-        "spotify": "",
-        "youtubeMusic": "",
-        "amazonMusic": "",
-        "deezer": ""
+        "youtubeMusic": "https://music.youtube.com/playlist?list=PLcn3LwU8VnK0"
       },
       "categories": [
         "Streaming",
@@ -352,7 +336,7 @@ window.STBV_DATA = {
       "fullName": "Alejandro Aramburú Senno",
       "birthday": "2004-04-17",
       "hometown": "Lima",
-      "role": "Lead Vocal (Vocalista Líder) · All-rounder",
+      "role": "Vocalista líder · All-rounder",
       "zodiac": "Aries",
       "mbti": "ENFJ",
       "emoji": "🐹",
@@ -388,7 +372,7 @@ window.STBV_DATA = {
       "fullName": "Kauê Penna Forte",
       "birthday": "2006-10-04",
       "hometown": "São João de Meriti, Río de Janeiro",
-      "role": "Main Vocal (Vocalista Principal)",
+      "role": "Vocalista principal",
       "zodiac": "Libra",
       "mbti": "INFP",
       "emoji": "🥝 / 🐆 / 🐨",
@@ -406,7 +390,7 @@ window.STBV_DATA = {
       "fullName": "Kenneth Jesús Lagunes Villegas",
       "birthday": "2009-10-18",
       "hometown": "Veracruz",
-      "role": "Lead Vocal (Vocalista Líder) · Menor del grupo",
+      "role": "Vocalista líder · Menor del grupo",
       "zodiac": "Libra",
       "mbti": "ENFJ",
       "emoji": "🔥 / 🦐 / 🦡 / 🐟",
