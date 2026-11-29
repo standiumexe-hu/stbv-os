@@ -187,3 +187,27 @@
 @media(max-width:430px){
   .taskbar:has(#player-task:not([hidden])) #clock{display:none}
 }
+
+.desktop{background-image:linear-gradient(#a18aa70b 1px,transparent 1px),linear-gradient(90deg,#a18aa70b 1px,transparent 1px);background-size:28px 28px}
+.window{box-shadow:3px 3px 0 #110d1b}
+.window-menu{padding:6px 12px}
+.window-path{margin-left:0;text-align:left}
+.window-content{min-height:0}
+.section-head{margin-bottom:16px}
+.bottom-note{justify-content:flex-end}
+.welcome-note{max-width:660px}
+.welcome-tagline{font-size:17px;color:#795775;margin:0 0 19px}
+.welcome-note .about-copy{font-size:14px;line-height:1.7;color:#493e50;margin:0 0 14px}
+.welcome-links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.welcome-links .shortcut{width:auto;min-height:44px;margin:0;padding:6px 9px;color:#493655;border:1px solid #b6a5b8;background:#fffaf5;gap:8px}
+.welcome-links .shortcut:hover{background:#e9d8e8}
+.welcome-links .app-icon{width:26px;height:26px;font-size:17px;box-shadow:none}
+.welcome-signature{font:12px/1.6 var(--mono);color:#795775;border-top:1px solid #d4c5d1;padding-top:15px;margin:0 0 14px}
+.welcome-contact{color:#63456f;text-decoration:underline}
+.playlist-help{margin:0 0 12px}
+.playlist-card{box-shadow:none}
+.game-launcher{grid-template-columns:repeat(2,minmax(0,112px));justify-content:start}
+.planned-games{margin-top:16px;border-top:1px solid #cdbfc9;padding-top:12px;color:#695c70;font-size:12px}
+.planned-games summary{cursor:pointer}
+.planned-games p{margin:8px 0 0}
+@media(max-width:650px){.welcome-note .about-copy{font-size:13px}.welcome-links{gap:6px}.welcome-links .shortcut{font-size:11px}.workspace{padding-top:14px}.game-launcher{grid-template-columns:repeat(2,minmax(0,112px))}}

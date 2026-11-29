@@ -36,7 +36,7 @@ function pauseExtraGame(){extraGamePause?.();}
 function disposeExtraGame(){extraGameCleanup?.();extraGamePause=null;extraGameCleanup=null;}
 function renderGames(root){
   const menu=el('div','game-launcher');menu.setAttribute('aria-label','Juegos del BRAVOVERSE');
-  const area=el('section','game-area');area.hidden=true;
+  const area=el('section','game-area');area.hidden=true;const upcoming=[];
   const games=[
     ['Photocard Match','Memorama de photocards.','cards','#f2bdd8'],
     ['BRAVO_CATCH.exe','Atrapa objetos.','catch','#c6d9fc'],
@@ -49,7 +49,7 @@ function renderGames(root){
   const glyphs={cards:'<rect x="4" y="5" width="12" height="18" rx="2" transform="rotate(-10 10 14)"/><rect x="12" y="7" width="12" height="18" rx="2" fill="currentColor"/><path d="m15 14 3 3 3-3" stroke="#fffaf5"/>',catch:'<path d="M5 16h20l-3 9H8zM10 16l2-5m8 5-2-5M15 3v5M5 7l3 3m17-3-3 3"/>',choreo:'<rect x="4" y="4" width="8" height="8" rx="1"/><rect x="18" y="4" width="8" height="8" rx="1" fill="currentColor"/><rect x="4" y="18" width="8" height="8" rx="1" fill="currentColor"/><rect x="18" y="18" width="8" height="8" rx="1"/>',case:'<path d="M3 9V5h10l3 4h11v16H3z"/><circle cx="14" cy="16" r="4"/><path d="m17 19 4 4"/>',link:'<path d="M5 6h10v9h10v10M5 25v-9h5"/><circle cx="5" cy="6" r="3" fill="currentColor"/><circle cx="25" cy="25" r="3" fill="currentColor"/><circle cx="5" cy="25" r="2"/>',fox:'<path d="M4 4l8 5h6l8-5-2 15-9 7-9-7z"/><path d="m9 16 2 1m8 0 2-1m-8 5h4"/>',match:'<path d="m8 3 5 5-5 5-5-5zm14 0 5 5-5 5-5-5zM8 17l5 5-5 5-5-5zm14 0 5 5-5 5-5-5z"/>'};
   let activeGame=null;
   games.forEach(([name,desc,key,color],i)=>{
-    const available=key==='cards'||key==='choreo';
+    const available=key==='cards'||key==='choreo';if(!available){upcoming.push(name);return;}
     const entry=el(available?'button':'div','game-shortcut'+(available?' available':' coming-soon'));
     entry.title=desc+(available?' — Jugar':' — En construcción');
     const icon=el('span','game-shortcut-icon');icon.style.setProperty('--game-color',color);icon.setAttribute('aria-hidden','true');
@@ -58,5 +58,5 @@ function renderGames(root){
     if(available){entry.type='button';entry.setAttribute('aria-expanded','false');entry.addEventListener('click',()=>{if(activeGame===key){area.scrollIntoView({block:'start'});return;}disposeExtraGame();area.replaceChildren();area.hidden=false;activeGame=key;menu.querySelectorAll('button').forEach(b=>b.setAttribute('aria-expanded',String(b===entry)));if(key==='cards')renderMemoryGame(area);else renderChoreoGame(area);area.scrollIntoView({block:'start'});});}
     menu.append(entry);
   });
-  root.append(menu,area);$('item-count').textContent='2 juegos disponibles / 7';
+  const planned=el('details','planned-games');planned.append(el('summary','','Juegos en desarrollo'),el('p','small-note',upcoming.join(' · ')));root.append(menu,area,planned);$('item-count').textContent='2 juegos disponibles';
 }
